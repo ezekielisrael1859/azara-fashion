@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AZARA — Luxury Nigerian fashion brand based in Lekki, Lagos. Premium contemporary African fashion. Luxury redefined. Culture celebrated." />
+  <meta name="keywords" content="AZARA, Nigerian fashion, luxury fashion Lagos, African fashion brand, Lekki fashion, bridal fashion Nigeria, evening wear Lagos" />
+  <meta name="author" content="AZARA Lagos" />
+  <meta property="og:title" content="AZARA — Luxury Redefined. Culture Celebrated." />
+  <meta property="og:description" content="Premium contemporary African fashion from Lekki, Lagos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ezekielisrael1859.github.io/azara-fashion" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#080808" />
+  <link rel="canonical" href="https://ezekielisrael1859.github.io/azara-fashion" />
+  <title>AZARA — Luxury Redefined. Culture Celebrated.</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <button class="nav__hamburger" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <a href="#hero" class="nav__logo" aria-label="AZARA home">AZARA</a>
+      <a href="#contact" class="nav__cta">Enquire</a>
+    </div>
+  </header>
+
+  <!-- Full-screen overlay menu -->
+  <nav class="menu-overlay" id="menuOverlay" role="navigation" aria-hidden="true">
+    <button class="menu-overlay__close" id="menuClose" aria-label="Close menu">✕</button>
+    <ul class="menu-overlay__list">
+      <li><a href="#collections" class="menu-link" data-num="01">Collections</a></li>
+      <li><a href="#story"       class="menu-link" data-num="02">Our Story</a></li>
+      <li><a href="#lookbook"    class="menu-link" data-num="03">Lookbook</a></li>
+      <li><a href="#process"     class="menu-link" data-num="04">Craft</a></li>
+      <li><a href="#testimonials" class="menu-link" data-num="05">Clients</a></li>
+      <li><a href="#contact"     class="menu-link" data-num="06">Order</a></li>
+      <li><a href="#faq"         class="menu-link" data-num="07">FAQ</a></li>
+    </ul>
+    <div class="menu-overlay__footer">
+      <span>@azaralagos</span>
+      <span>Lekki, Lagos</span>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ════════════════════════════════
+         HERO
+    ════════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero__bg">
+        <img
+          src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=1400"
+          alt="AZARA editorial fashion model"
+          class="hero__img"
+          fetchpriority="high"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal-up">Lekki · Lagos · Nigeria</p>
+        <h1 class="hero__title reveal-up" style="--delay:0.15s">
+          <span class="hero__title-line">Luxury</span>
+          <span class="hero__title-line hero__title-line--italic">Redefined.</span>
+        </h1>
+        <p class="hero__sub reveal-up" style="--delay:0.3s">Culture celebrated through every stitch.</p>
+        <a href="#collections" class="btn-primary reveal-up" style="--delay:0.45s">Explore Collections</a>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         COLLECTIONS
+    ════════════════════════════════ -->
+    <section class="collections" id="collections" aria-label="Collections">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">SS 2025</p>
+          <h2 class="section-title">The Collections</h2>
+        </header>
+
+        <div class="collections__grid">
+
+          <article class="col-card reveal-up" style="--delay:0s">
+            <div class="col-card__img-wrap">
+              <img
+                src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="New Season Collection"
+                class="col-card__img"
+                loading="lazy"
+              />
+              <div class="col-card__overlay"></div>
+            </div>
+            <div class="col-card__body">
+              <span class="col-card__num">01</span>
+              <h3 class="col-card__title">New Season</h3>
+              <p class="col-card__desc">Bold silhouettes. Contemporary African expression for the woman who commands every room.</p>
+              <a href="#contact" class="col-card__link">Enquire <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="col-card reveal-up" style="--delay:0.1s">
+            <div class="col-card__img-wrap">
+              <img
+                src="https://images.pexels.com/photos/2220317/pexels-photo-2220317.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Evening Wear Collection"
+                class="col-card__img"
+                loading="lazy"
+              />
+              <div class="col-card__overlay"></div>
+            </div>
+            <div class="col-card__body">
+              <span class="col-card__num">02</span>
+              <h3 class="col-card__title">Evening Wear</h3>
+              <p class="col-card__desc">Dramatic gowns and sculpted cuts for the occasions that demand you be unforgettable.</p>
+              <a href="#contact" class="col-card__link">Enquire <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="col-card reveal-up" style="--delay:0.2s">
+            <div class="col-card__img-wrap">
+              <img
+                src="https://images.pexels.com/photos/1043473/pexels-photo-1043473.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Bridal Collection"
+                class="col-card__img"
+                loading="lazy"
+              />
+              <div class="col-card__overlay"></div>
+            </div>
+            <div class="col-card__body">
+              <span class="col-card__num">03</span>
+              <h3 class="col-card__title">Bridal</h3>
+              <p class="col-card__desc">Heirloom-quality bridal wear that weaves cultural heritage into your most sacred day.</p>
+              <a href="#contact" class="col-card__link">Enquire <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="col-card reveal-up" style="--delay:0.3s">
+            <div class="col-card__img-wrap">
+              <img
+                src="https://images.pexels.com/photos/322207/pexels-photo-322207.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Accessories Collection"
+                class="col-card__img"
+                loading="lazy"
+              />
+              <div class="col-card__overlay"></div>
+            </div>
+            <div class="col-card__body">
+              <span class="col-card__num">04</span>
+              <h3 class="col-card__title">Accessories</h3>
+              <p class="col-card__desc">Handcrafted pieces — beaded, woven, cast — that complete the AZARA woman.</p>
+              <a href="#contact" class="col-card__link">Enquire <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         BRAND STORY
+    ════════════════════════════════ -->
+    <section class="story" id="story" aria-label="Brand Story">
+      <div class="story__inner">
+        <div class="story__img-col reveal-left">
+          <img
+            src="https://images.pexels.com/photos/3622622/pexels-photo-3622622.jpeg?auto=compress&cs=tinysrgb&w=900"
+            alt="AZARA atelier"
+            class="story__img"
+            loading="lazy"
+          />
+          <div class="story__img-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="story__text-col reveal-right">
+          <p class="section-eyebrow">The House of AZARA</p>
+          <h2 class="story__title">Africa's luxury<br /><em>is not a trend.</em><br />It is a truth.</h2>
+          <p class="story__body">
+            AZARA was born in Lekki, Lagos — from the conviction that African women deserve fashion that does not ask them to choose between heritage and high style. We design for the woman who is rooted, global, and undeniable.
+          </p>
+          <p class="story__body">
+            Every piece begins as a conversation: with culture, with craft, with the client. The result is not just clothing. It is a declaration.
+          </p>
+          <div class="story__stats">
+            <div class="story__stat">
+              <span class="story__stat-num">7+</span>
+              <span class="story__stat-label">Years of craft</span>
+            </div>
+            <div class="story__stat">
+              <span class="story__stat-num">500+</span>
+              <span class="story__stat-label">Clients dressed</span>
+            </div>
+            <div class="story__stat">
+              <span class="story__stat-num">100%</span>
+              <span class="story__stat-label">Made in Lagos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         LOOKBOOK
+    ════════════════════════════════ -->
+    <section class="lookbook" id="lookbook" aria-label="Featured Lookbook">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">Editorial</p>
+          <h2 class="section-title">The Lookbook</h2>
+        </header>
+
+        <div class="lookbook__grid">
+          <figure class="look-item look-item--tall reveal-up" style="--delay:0s">
+            <img
+              src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=900"
+              alt="AZARA lookbook editorial one"
+              class="look-item__img"
+              loading="lazy"
+            />
+            <div class="look-item__hover">
+              <span>Look 01</span>
+            </div>
+          </figure>
+
+          <div class="lookbook__col-right">
+            <figure class="look-item reveal-up" style="--delay:0.15s">
+              <img
+                src="https://images.pexels.com/photos/3622622/pexels-photo-3622622.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="AZARA lookbook editorial two"
+                class="look-item__img"
+                loading="lazy"
+              />
+              <div class="look-item__hover">
+                <span>Look 02</span>
+              </div>
+            </figure>
+            <figure class="look-item reveal-up" style="--delay:0.3s">
+              <img
+                src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="AZARA lookbook editorial three"
+                class="look-item__img"
+                loading="lazy"
+              />
+              <div class="look-item__hover">
+                <span>Look 03</span>
+              </div>
+            </figure>
+          </div>
+        </div>
+
+        <p class="lookbook__ig reveal-up">
+          Follow the full story
+          <a href="https://instagram.com/azaralagos" target="_blank" rel="noopener" class="lookbook__ig-link">@azaralagos</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         PROCESS
+    ════════════════════════════════ -->
+    <section class="process" id="process" aria-label="Our Process">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">The Craft</p>
+          <h2 class="section-title">How we build<br /><em>your piece</em></h2>
+        </header>
+
+        <div class="process__steps">
+
+          <div class="process__step reveal-up" style="--delay:0s">
+            <div class="process__step-top">
+              <span class="process__step-num">I</span>
+              <div class="process__step-line" aria-hidden="true"></div>
+            </div>
+            <h3 class="process__step-title">Consultation</h3>
+            <p class="process__step-desc">Every commission begins with a conversation. We discuss your vision, the occasion, your body, your story. Nothing is assumed.</p>
+          </div>
+
+          <div class="process__step reveal-up" style="--delay:0.1s">
+            <div class="process__step-top">
+              <span class="process__step-num">II</span>
+              <div class="process__step-line" aria-hidden="true"></div>
+            </div>
+            <h3 class="process__step-title">Materials</h3>
+            <p class="process__step-desc">We source only premium fabrics — Ankara, aso-oke, duchess satin, French lace — chosen for how they move, last, and feel against skin.</p>
+          </div>
+
+          <div class="process__step reveal-up" style="--delay:0.2s">
+            <div class="process__step-top">
+              <span class="process__step-num">III</span>
+              <div class="process__step-line" aria-hidden="true"></div>
+            </div>
+            <h3 class="process__step-title">Fitting</h3>
+            <p class="process__step-desc">Up to three fittings ensure the garment moves with you. We do not rush this stage. Precision is the luxury.</p>
+          </div>
+
+          <div class="process__step reveal-up" style="--delay:0.3s">
+            <div class="process__step-top">
+              <span class="process__step-num">IV</span>
+              <div class="process__step-line" aria-hidden="true"></div>
+            </div>
+            <h3 class="process__step-title">Delivery</h3>
+            <p class="process__step-desc">Each finished piece is pressed, wrapped, and delivered with the care it deserves. Lagos-wide delivery available.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         TESTIMONIALS
+    ════════════════════════════════ -->
+    <section class="testimonials" id="testimonials" aria-label="Client Testimonials">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">Clients</p>
+          <h2 class="section-title">What they say</h2>
+        </header>
+
+        <div class="testi__grid">
+
+          <blockquote class="testi-card reveal-up" style="--delay:0s">
+            <p class="testi-card__quote">"My bridal look was beyond anything I imagined. Every guest asked who made the dress. AZARA understood me completely."</p>
+            <footer class="testi-card__footer">
+              <span class="testi-card__name">Adaeze O.</span>
+              <span class="testi-card__role">Bride, 2024</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testi-card reveal-up" style="--delay:0.12s">
+            <p class="testi-card__quote">"I wore AZARA to the AMVCA and I have never felt more powerful in a piece of clothing. The craftsmanship is world-class."</p>
+            <footer class="testi-card__footer">
+              <span class="testi-card__name">Temi A.</span>
+              <span class="testi-card__role">Media personality</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testi-card reveal-up" style="--delay:0.24s">
+            <p class="testi-card__quote">"From first consultation to final delivery — the process was seamless. This is what luxury is supposed to feel like."</p>
+            <footer class="testi-card__footer">
+              <span class="testi-card__name">Funmi B.</span>
+              <span class="testi-card__role">Corporate executive</span>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         CONTACT / ORDER
+    ════════════════════════════════ -->
+    <section class="contact" id="contact" aria-label="Contact and Order">
+      <div class="contact__inner">
+
+        <div class="contact__text reveal-left">
+          <p class="section-eyebrow">Begin Your Commission</p>
+          <h2 class="contact__title">Let us dress<br /><em>your moment.</em></h2>
+          <p class="contact__body">Fill in your details and we will reach out within 24 hours to begin your AZARA experience.</p>
+          <div class="contact__detail">
+            <span>📍</span>
+            <span>Lekki, Lagos, Nigeria</span>
+          </div>
+          <div class="contact__detail">
+            <span>📸</span>
+            <a href="https://instagram.com/azaralagos" target="_blank" rel="noopener">@azaralagos</a>
+          </div>
+        </div>
+
+        <div class="contact__form-col reveal-right">
+          <div class="contact__form" id="enquiryForm">
+
+            <div class="form-group">
+              <label class="form-label" for="fname">Full Name</label>
+              <input class="form-input" type="text" id="fname" name="fname" placeholder="Your full name" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="fphone">Phone Number</label>
+              <input class="form-input" type="tel" id="fphone" name="fphone" placeholder="+234 800 000 0000" required autocomplete="tel" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="femail">Email Address</label>
+              <input class="form-input" type="email" id="femail" name="femail" placeholder="your@email.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="fcollection">Collection Interest</label>
+              <select class="form-input form-select" id="fcollection" name="fcollection" required>
+                <option value="" disabled selected>Select a collection</option>
+                <option value="New Season">New Season</option>
+                <option value="Evening Wear">Evening Wear</option>
+                <option value="Bridal">Bridal</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Custom Commission">Custom Commission</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="fmessage">Your Message</label>
+              <textarea class="form-input form-textarea" id="fmessage" name="fmessage" placeholder="Tell us about your vision, occasion, timeline..." rows="4" required></textarea>
+            </div>
+
+            <button class="btn-primary btn-full" type="button" id="submitBtn">
+              Send via WhatsApp
+            </button>
+            <p class="form-note">We respond within 24 hours.</p>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         FAQ
+    ════════════════════════════════ -->
+    <section class="faq" id="faq" aria-label="Frequently Asked Questions">
+      <div class="container container--narrow">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">Questions</p>
+          <h2 class="section-title">FAQ</h2>
+        </header>
+
+        <div class="faq__list">
+
+          <details class="faq-item reveal-up" style="--delay:0s">
+            <summary class="faq-item__q">How far in advance should I place my order?</summary>
+            <p class="faq-item__a">We recommend reaching out at least 4–6 weeks before your event for bespoke commissions, and 2–3 weeks for ready-to-wear pieces. Bridal orders require a minimum of 8 weeks.</p>
+          </details>
+
+          <details class="faq-item reveal-up" style="--delay:0.08s">
+            <summary class="faq-item__q">Do you offer ready-to-wear or only bespoke?</summary>
+            <p class="faq-item__a">Both. Our New Season and Accessories collections include ready-to-wear pieces available for immediate purchase. Evening Wear and Bridal are fully bespoke to your measurements and brief.</p>
+          </details>
+
+          <details class="faq-item reveal-up" style="--delay:0.16s">
+            <summary class="faq-item__q">How many fittings are included?</summary>
+            <p class="faq-item__a">All bespoke commissions include up to three fittings — initial, progress, and final — at our Lekki atelier. Virtual fittings are available for clients outside Lagos.</p>
+          </details>
+
+          <details class="faq-item reveal-up" style="--delay:0.24s">
+            <summary class="faq-item__q">Do you deliver outside Lagos?</summary>
+            <p class="faq-item__a">Yes. We deliver across Nigeria via trusted couriers. International shipping to the UK, US, and Canada is available on request. Delivery timelines and costs are confirmed at enquiry.</p>
+          </details>
+
+          <details class="faq-item reveal-up" style="--delay:0.32s">
+            <summary class="faq-item__q">What is your pricing range?</summary>
+            <p class="faq-item__a">AZARA pieces begin at ₦150,000 for ready-to-wear accessories and range upward based on materials, complexity, and collection. All pricing is shared transparently during your consultation.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════
+       FOOTER
+  ════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner container">
+      <div class="footer__top">
+        <a href="#hero" class="footer__logo">AZARA</a>
+        <p class="footer__tagline">Luxury redefined. Culture celebrated.</p>
+        <a
+          href="https://instagram.com/azaralagos"
+          class="footer__ig"
+          target="_blank"
+          rel="noopener"
+          aria-label="AZARA on Instagram"
+        >@azaralagos</a>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2025 AZARA Lagos. All rights reserved.</p>
+        <p class="footer__credit">
+          Site by <a href="https://israelorokpo.github.io" target="_blank" rel="noopener">Orokpo Israel</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════
+       MOBILE BOTTOM NAV
+  ════════════════════════════════ -->
+  <nav class="bottom-nav" aria-label="Mobile quick navigation">
+    <a href="#collections" class="bottom-nav__item">
+      <span class="bottom-nav__icon" aria-hidden="true">✦</span>
+      <span class="bottom-nav__label">Collections</span>
+    </a>
+    <a href="#story" class="bottom-nav__item">
+      <span class="bottom-nav__icon" aria-hidden="true">◈</span>
+      <span class="bottom-nav__label">Story</span>
+    </a>
+    <a href="#contact" class="bottom-nav__item">
+      <span class="bottom-nav__icon" aria-hidden="true">◇</span>
+      <span class="bottom-nav__label">Order</span>
+    </a>
+    <a href="#faq" class="bottom-nav__item">
+      <span class="bottom-nav__icon" aria-hidden="true">?</span>
+      <span class="bottom-nav__label">FAQ</span>
+    </a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
